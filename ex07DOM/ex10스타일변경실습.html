@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box"></div>
+    <button id="circle">원</button>
+    <button id="square">직사각형</button>
+    <script>
+        // 초기 : 파란박스
+        // 원 버튼 클릭 : 주황색 원
+        // borderRadius : 원 속성
+        // 직사각형 버튼 : 토마토색 직사각형
+        // width: 300px
+
+        let box = document.getElementById('box');
+        let circle = document.getElementById('circle');
+        let square = document.getElementById('square');
+
+        circle.addEventListener("click",()=> {
+            //box의 bgcolor 를 orange로
+            box.style.backgroundColor = 'orange';
+            //box의 borderRadius를 50%로
+            box.style.borderRadius ='50%';
+
+            box.style.width = '100px';
+        })
+
+        square.addEventListener('click',()=> {
+            // box의 bgcolor를 tomato로
+            box.style.backgroundColor = 'tomato';
+            // box의 width를 300px로
+            box.style.width = '300px';
+
+            box.style.borderRadius = '0%';
+        })
+    </script>
+</body>
+
+</html>

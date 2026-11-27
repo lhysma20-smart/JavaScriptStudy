@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> 클릭 해봅시다 </h1>
+    <button id="h1"> h1 태그 생성 </button>
+    <button id="a"> a 태그 생성 </button>
+    <button id="ul"> ul 태그 생성 </button>
+
+    <div id="div"> </div>
+    <script>
+        //1. id로 요소 가지고 오기
+        let h1 = document.getElementById('h1');
+        let a = document.getElementById('a');
+        let ul = document.getElementById('ul');
+        let div = document.getElementById('div');
+        //2. 이벤트리스너 활용해서 클릭이벤트 발생시 h1태그로 DOM 활용하기 출력
+        h1.addEventListener('click',()=> {
+            div.innerHTML += '<h1>DOM 활용하기</h1>'
+        })
+        //3. a태그 Google로 가보자! 출력
+        a.addEventListener('click',()=> {
+            div.innerHTML += '<a href = "http://www.google.com">Google로 가보자!</a>'
+        })
+        //4. ul태그 HTML, CSS, JS 출력
+        ul.addEventListener('click',()=> {
+            div.innerHTML += '<ul> <li>HTML</li> <li>CSS</li> <li>JS</li> </ul>'
+        })
+    </script>
+</body>
+</html>

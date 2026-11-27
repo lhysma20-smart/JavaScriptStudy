@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="img" width="300px" src="https://img8.yna.co.kr/etc/inner/KR/2024/03/08/AKR20240308060900004_04_i_P4.jpg" alt="">
+    <button id="btn">클릭</button>
+
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script>
+        // 요소의 속성을 조회하는 방법
+        // $(선택자 or 요소).attr(속성명)
+        let src =$('#img').attr('src');
+        console.log(src);
+        
+        // 요소의 속성을 변경하는 방법
+        // $(선택자 or 요소).attr(속성명, 변경값)
+        //$('#img').attr('src','https://octapi.lxzin.com/interior/vImgFileSeq/202210/11/8ede80a1-1d0c-4839-bcc3-97bd4f357ecd.jpg')
+
+        // 버튼을 클릭하면 src 속성이 2번째 이미지로 변경될수 있도록 이벤트 처리
+        $('#btn').on('click',()=> {
+            $('#img').attr('src','https://octapi.lxzin.com/interior/vImgFileSeq/202210/11/8ede80a1-1d0c-4839-bcc3-97bd4f357ecd.jpg')
+        })
+    </script>
+</body>
+</html>

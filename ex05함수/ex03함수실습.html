@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 이모지와 숫자를 입력받은 후 삼각형 모양을 출력하는 
+        // halfPyramid() 함수 구현
+        // 1. 사용자에게 이모지 입력 받는다
+        // 2. 사용자에게 몇행을 입력받는다(몇줄자리 삼각형을 만들까요?)
+        // 3. 두개의 입력값을 halfPyramid() 매개변수로 전달
+
+        let emoji = prompt("이모지 하나를 입력하세요");
+        let num = parseInt(prompt("몇줄자리 삼각형을 만들까요?"));
+
+        let halfPyramid = (emoji, num) => {
+
+            //행
+
+            for(let i = 1; i <= num; i++) {
+                for(let j = 1; j <= i; j++) {
+                    document.write(emoji);
+                }
+                    document.write("<br>");
+                    
+
+            }
+
+            
+            
+        }
+
+        halfPyramid(emoji, num);    
+
+        
+        
+
+
+
+
+    </script>
+    
+</body>
+</html>

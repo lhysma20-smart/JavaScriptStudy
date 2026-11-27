@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>즐거운 목요일~~</h1>
+    <!-- 제이쿼리 라이브러리 사용하는 방법 -->
+     <!-- 1. 직접 다운로드 받아서 로드하기 -->
+    <script src="./jquery-3.7.1.min.js"></script>
+
+    <!-- 2. CDN을 활용해서 로드하기 -->
+     <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> -->
+    
+    
+    <script>
+        //let h1 = document.querySelector('h1');
+
+        // 1. jquery 라이브러리로 html요소를 불러올때
+        // $(요소명)
+        $('h1');
+
+        console.log($('h1'));
+
+        //2. jquery 라이브러리로 내용을 가지고 올때
+        // $(요소명).html()
+        $('h1').html();
+        console.log($('h1').html());
+
+        // $(요소명).text()
+        $('h1').text();
+        console.log($('h1').text());
+
+        //3. jquery 라이브러리로 내용을 변경할때
+        // $(요소명).html(변경값)
+        $('h1').html('<h1> 변경내용 </h1>');
+        //$('h1').text('<h3>변경내용</h3>');
+        
+        // .html() === innerHTML
+        // -> 변경값에 HTML 태그를 적용이 가능
+
+        // .text() === TextContent
+        // -> 변경값에 HTML 태그를 적용이 불가능
+
+        //4. 스타일 수정
+        //h1.style.color = 'red';
+
+        // $(요소).css('스타일속성','변경값')
+        $('h1').css('color','green');
+        // h1의 폰트사이즈(font-size)를 100px
+        $('h1').css('font-size','100px')
+        // h1의 폰트체(font-family)를 굴림
+        $('h1').css('font-family','굴림')
+
+        // 다중스타일 제어
+        // 1. js의 객체 형태로 스타일 적용시키기
+        // {key : value}
+        $('h1').css({'color' : 'red', 'font-family' : '궁서'});
+
+        //2. 메서드 체인 활용
+        $('h1').css('color','blue').css('font-size','15px');
+    </script>
+</body>
+</html>

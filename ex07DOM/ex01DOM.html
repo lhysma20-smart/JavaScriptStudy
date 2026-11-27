@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="tit">문서객체모델~</h1>
+    <ul>
+      <li class="subject">HTML</li>
+      <li class="subject">CSS</li>
+      <li class="subject">JS</li>
+    </ul>
+
+
+
+    <script>
+        // DOM(문서객체모델) : html '요소' js에서 사용할 수 있는 형태 '객체'로 변환
+
+        // getElement 메서드를 통해 요소를 조회
+        // -> id, class, tagName, name 값 통해 검색
+
+        // 1. getElementByID : 아이디로 가지고 오는 방법
+        let tit=document.getElementById("tit");
+        console.log(tit);
+
+        // 2.getElementsByClassName : 클래스 이름 가지고 오는 방법
+        let subject = document.getElementsByClassName("subject");
+        console.log(subject);
+        console.log(subject[0]);
+
+        // 3.getElementsByTagName : 태그이름으로 가지고 오는 방법
+        // li 태그를 가지고 와서 조회하기
+        // 그 중에서 가장 첫번째 li요소 출력
+        let li = document.getElementsByTagName("li");
+        console.log(li[0]);
+
+
+        // 4. getElementsByName : 이름으로 가지고 오는 방법
+        // 
+
+
+
+        
+        
+        
+        
+
+
+
+
+    </script>
+    
+</body>
+</html>

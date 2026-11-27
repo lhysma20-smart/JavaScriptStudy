@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Js</li>
+    </ul>
+
+    <p id = "hello">Hello Js</p> 
+    <p>Hello Css</p>
+
+
+
+    <script>
+        // 요소 접근 메서드
+        // 1. querySelectctor : 선택자 이용해서 하나의 요소 검색
+
+        let hello = document.querySelector("#hello");
+        console.log(hello);
+
+        // 2. queryselectorAll : 선택자를 이용해서 모든 요소 검색
+        // NodeList 유사배열 형태를 지니고 있다.
+        let li = document.querySelectorAll("li");
+        console.log(li);
+
+        // for문 적용해서 모든 요소 출력 
+        
+        for(let i = 0; i < 3; i++) {
+            let li = document.querySelectorAll("li");
+            console.log(li[i]);
+            
+        }
+        
+
+
+
+
+    </script>
+    
+</body>
+</html>

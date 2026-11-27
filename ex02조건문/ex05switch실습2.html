@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        let score = parseInt(prompt("점수 입력"));
+
+        let a = parseInt(score/ 10 )
+        
+        // 90점 이상 -> A 학점 , 80점 이상 B ...
+        switch(a){
+            case 10:
+            case 9:
+                alert("A 입니다.");
+                break;
+            case 8 :
+                alert("B 입니다");
+                break;
+            case 7 :
+                alert("C 입니다");
+                break;
+            default:
+                alert("F 입니다");    
+
+
+        }
+ 
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <script>
+        /*
+            배열이란? 여러 개의 데이터들을 하나의 공간에 저장하고
+            관리하는 자료형
+            - 배열의 길이가 가변적이다
+            - 배열을 넣을 수 있는 자료형에는 제한이 없다
+        
+        */
+
+        //배열 선언
+        let a =[];
+        let b = new Array();
+
+        //배열 선언과 동시에 데이터 할당
+        let c =[1,2,3]; //길이(크기)가 3
+        //let c =[1]; // 길이(크기)가 1
+        let d = new Array(1,2,3); // 길이(크기)가 3
+        //let d = new Array(3); // 길이(크기)가 3
+
+        // 빈배열 생성
+        let array =[];
+
+        // 배열에 데이터 추가
+        array[0] =1;
+        array[1] = "고선아";
+        array[2] = true;
+        array[3] =[1,2,3]; 
+        console.log(array[3]);
+        console.log(array[3][2]);
+
+        array[4] = {name : "suna"}; //객체
+        console.log(array[4].name);
+        console.log(array[4]);
+
+        console.log(array);
+        
+        // 배열 데이터 수정
+
+        // - 배열 인덱스값 활용하기
+        // ex) 0번째 인덱스에 데이터 1400으로 바꾸고 싶어!
+        array[0] = 1400;
+        console.log(array);
+
+        // 배열에서 사용하는 함수를 활용하기
+        // 1. push()
+        // - 배열의 마지막 위치에 데이터 추가하는 함수
+        // - 데이터를 추가할 때 1개 이상 추가 가능
+        array.push(1);
+        console.log(array);
+        array.push(1,2,3);
+        console.log(array);
+
+        //2. splice()
+        //- 배열의 데이터 삭제하는 함수
+        //- splice(시작인덱스, 삭제할 갯수)
+        //ex) 0번째 인덱스 데이터부터 2개 지울거야!
+        array.splice(0,2);
+        console.log(array);
+
+        //3. includes()
+        // - 배열 내에 특정 데이터가 있는지 확인
+        // - 배열이름.includes(데이터)
+        // - 데이터가 있으면 true, 없으면 false로 반환
+        console.log(array.includes(3));
+        
+        //4. indexOf()
+        // - 배열 내에 찾고 싶은 데이터의 방번호를 알려주는 기능
+        // - 배열이름.indexOf(데이터)
+        // - 데이터가 있으면 인덱스번호 제공, 없으면 -1반환
+        console.log(array.indexOf(4));
+
+        //5. slice()
+        // - 특정 범위에 해당하는 데이터들을 잘라내는 함수
+        // - 배열이름.slice(시작인덱스, 끝인덱스)
+        // - 끝인덱스는 미포함
+        // - 잘라낸 데이터들을 복사해서 새로운 배열로 반환(기존 배열 영향x)
+        // ex) 1번인덱스 부터 3번인덱스까지 잘라내기!
+        let newArray =array.slice(1,4);
+        console.log(newArray);
+
+        // console.log(array.slice(1,4));
+        //  console.log(array);
+        
+
+        
+        
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+
+
+         // 내장객체 : 자바스크립트 엔진이 제공하는 객체
+        // 종류 : Date, Array, String, Math...
+
+        // 특정 날짜
+        //new Date(연도, 월, 일, 시, 분, 초);
+        // ★월은 0부터 시작 ex) 5 => 6월
+        let birth = new Date(2026, 7, 25, 17, 15, 13);
+        console.log(birth);
+
+        let today = new Date();
+        console.log(today);
+
+        let t_year = today.getFullYear();
+        console.log(t_year);
+        // 월
+        let t_month = today.getMonth() + 1;
+        console.log(t_month);
+        // 일
+        let t_date = today.getDate();
+        // 시
+        let t_hour = today.getHours();
+        // 분
+        let t_minute = today.getMinutes();
+        // 초
+        let t_second = today.getSeconds();
+        // 요일 (getDay)
+        // 일요일 0, 월요일 1, 화요일 2.....
+        let t_day = today.getDay();
+        console.log(t_day);
+
+        // 만약에 t_day가 0이면 일요일, 1이면 월요일 .....
+        // r_day = '일';
+        // r_day 출력
+        let r_day = "";
+
+        if (t_day == 0) {
+            r_day = "일";
+        } else if (t_day == 1) {
+            r_day = "월";
+        }
+        else if (t_day == 2) {
+            r_day = "화";
+        }
+        else if (t_day == 3) {
+            r_day = "수";
+        }
+        else if (t_day == 4) {
+            r_day = "목";
+        }
+        else if (t_day == 5) {
+            r_day = "금";
+        }
+        else if (t_day == 6) {
+            r_day = "토";
+        }
+        // 화면상 년(t_year), 월(t_month), 일(t_date), 
+        // 요일(r_day), 시(t_hour), 분(t_minute), 초(t_second) 출력하기
+        document.write(`오늘은 ${t_year}년 ${t_month}월 ${t_date}일
+            ${r_day}요일 ${t_hour}시 ${t_minute}분 ${t_second}초 입니다
+        `)
+
+
+
+
+        
+
+        
+        
+        
+        
+        
+
+
+
+    </script>
+    
+</body>
+</html>

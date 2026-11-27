@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Js</li>
+    </ul>
+
+    <p>Hello Js</p> 
+    <p>Hello Css</p>
+
+    <script>
+        // tagName 으로 p요소 객체 가져오기
+        let tag = document.getElementsByTagName("p");
+        console.log(tag[0]);
+        console.log(tag[1]);
+
+        // 스타일 적용하기
+        //html요소객체.style.속성 == "적용할 속성"
+
+        tag[0].style.color = "blue";
+        tag[1].style.backgroundColor = "yellow"; 
+        
+
+
+    </script>
+    
+</body>
+</html>

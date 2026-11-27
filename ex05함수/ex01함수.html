@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        /*
+
+        함수 : 특별한 목적의 작업을 수행하기 위해서 독립적으로 설계된 블록
+               내가 편하게 사용하기 위해서 만드는 기능
+               input, output, 로직 정의
+
+        */
+       
+       // hello(); 선언 전 호출 가능하다(예측 불가능한 코드) 
+
+        // 함수 선언 방식
+        // 1. 함수 선언문
+        // -> 함수 선언문으로 함수를 정의한 후 함수 호출 시 어디서든 호출이 가능
+        function hello() {
+            console.log('안녕 나는 함수선언문이야');
+            
+        }
+        //hello();
+
+        // js에서는 매개변수에 변수 키워드(let,var,const) 작성x
+        // -> 함수가 실행될 때 값을 받기 위한 변수 이름 같은 자리표시자이기 때문에 
+        // 이미 변수처럼 다뤄짐
+
+        function hello2(a,b) {
+            console.log(a,b);
+            
+        }
+
+        hello2(1,'');
+
+        function hello3() {
+            return 1;
+        }
+        let result = hello3();
+        console.log(result);
+        
+
+
+        // 2. 함수 표현식
+        // -> 함수를 값으로 취급
+        let hello4 = function() {
+            console.log('hello4');
+            
+        }
+        hello4();
+
+        // 매개변수가 있는 함수
+        let hello5 = function(a,b) {
+
+        }
+
+        hello5(1, 2);
+
+        // 리턴값이 있는 함수(표현식)
+        function hello6() {
+            return 2;
+        }
+        let res = hello6();
+        console.log(res);
+
+
+
+        // 3. 화살표 함수
+        let hello7 = () => {
+            console.log('hello7 실행');
+            
+        }
+        hello7();
+
+        let hello8 = (a,b) => {
+            console.log(a,b);
+            
+        }
+        hello8('선아',1);
+
+        // 리턴값이 있는 함수
+        let hello9 = (name) => {
+            return `안녕하세요 제 이름은 ${name}입니다.`
+        }
+        console.log(hello9('고선아'));
+        
+
+
+
+
+    </script>
+    
+</body>
+</html>
